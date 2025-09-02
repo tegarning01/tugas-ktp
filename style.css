@@ -1,0 +1,74 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.ktp {
+  position: relative;
+  width: 700px;
+  height: 400px;
+  background: url("bgktp1.jpg") no-repeat center;
+  background-size:contain;
+  border-radius: 10px;
+  padding: 40px;
+  color: #000;
+  font-size: 16px;
+}
+
+.nik {
+  position: absolute;
+  top: 99px;
+  left: 170px;
+  font-weight: bold;
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+
+.provinsi {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  font-weight: bold;
+  text-align: center;
+  width: 100%;
+  font-size: 40px;
+  letter-spacing: 1px;
+}
+
+.field {
+  position: absolute;
+  font-size: 16px;
+}
+
+
+
+.nama { top: 130px; left: 240px; font-weight: bold; }
+.ttl { top: 158px; left: 240px; font-weight: bold; }
+.jk { top: 182px; left: 240px; font-weight: bold; }
+.gol { top: 184px; left: 520px; font-weight: bold; }
+.alamat { top: 203px; left: 240px; font-weight: bold; }
+.rtrw { top: 231px; left: 240px; font-weight: bold; }
+.desa { top: 253px; left: 240px; font-weight: bold; }
+.kec { top: 277px; left: 240px; font-weight: bold; }
+.agama { top: 302px; left: 240px; font-weight: bold; }
+.status { top: 324px; left: 240px; font-weight: bold; }
+.pekerjaan { top: 347px; left: 240px; font-weight: bold; }
+.wn { top: 370px; left: 240px; font-weight: bold; }
+.berlaku { top: 395px; left: 240px; font-weight: bold; }
+.tgl { top: 330px; left: 585px; font-weight: bold; text-align: center;}
+.ttd { top: 390px; left: 585px; font-weight: bold; }
+
+.photo {
+  position: absolute;
+  top: 100px;
+  right:37px;
+  width: 180px;
+  height: 220px;
+  border: 2px solid #000;
+  background: #ddd url("wewewe.jpg") no-repeat center;
+  background-size: cover;
+}
